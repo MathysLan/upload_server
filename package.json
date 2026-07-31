@@ -1,0 +1,8 @@
+{
+  "name": "upload-server",
+  "version": "1.0.0",
+  "description": "Dépôt de vidéos vers Cloudflare R2 (URLs signées) — jeu de l'Imitation",
+  "main": "src/server.js",
+  "scripts": { "start": "node src/server.js", "test": "node test-r2.js" },
+  "engines": { "node": ">=18" }
+}
